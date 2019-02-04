@@ -1,8 +1,8 @@
 ### Jonah Roesler (Team Leader):
-The team leader and will be setting up web app (I forgot what exactly the tomcat thing is supposed to call), the database interactivity and the creating the UI as well as setting up the Task System. 
+The team leader and will be setting up web server and interactivity, and joint working with Alyssa on database interactivity.
 
 ### Alyssa Jia:
-Will be setting up the database and its interactivity and creating the UI.
+Will be setting up the database and joint working on interactivity with Jonah and creating the UI.
 
 ### Bogdan Bielka:
-Will be Developing the Messaging System and the Task System.
+Will be Developing the Messaging System and the Task System. Will coordinate with Jonah to create back end implementation.

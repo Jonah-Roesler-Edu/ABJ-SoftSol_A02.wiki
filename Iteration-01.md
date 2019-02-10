@@ -9,6 +9,6 @@ This is the page which describes what we did for Iteration 01.
 Component Diagram:
 
 Issues and Bugs:
-Server can't read files except by hard path.
+* Server can't read files except by hard path.
 
 Documentation:

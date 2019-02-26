@@ -19,6 +19,8 @@ Register Use Case
 
 2 CRC Cards (Login and Register:
 
+Look in iteration 01 docx
+
 3 Metrics and Measurements:
 
 Metrics: Performance attribute (Example: Speed)

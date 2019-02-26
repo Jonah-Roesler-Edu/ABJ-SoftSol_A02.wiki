@@ -19,7 +19,7 @@ Register Use Case
 
 2 CRC Cards (Login and Register:
 
-Look in iteration 01 docx
+Look in iteration 01 branch word docx
 
 3 Metrics and Measurements:
 
@@ -47,7 +47,7 @@ Web Service Response time
 
 Component Diagram:
 
-Look in iteration 01 docx
+Look in iteration 01 branch word docx
 
 Issues and Bugs:
 * Server can't read files except by hard path.

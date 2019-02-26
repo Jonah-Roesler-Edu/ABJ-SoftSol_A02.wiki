@@ -1,13 +1,14 @@
 This is the page which describes what we did for Iteration 01.
 
 2 Use Cases (Login and Register):
-![Login](https://drive.google.com/drive/folders/1rnLeGNFIq76uC0J9lLpkOxKV6WCTiGHc)
+
 Login Use Case
 1.	The use case starts when the user opens the main or default page of the web app.
 2.	The user proceed to the login page via a link or button.
 3.	The login page presents a form and accepts a username and password
 a.	It also presents a link to the register page
 4.	From there they can enter their credentials and hit “Login” to proceed to their profile page and the use case ends.
+
 Register Use Case
 1.	The use case starts when the user opens the main or default page of the web app.
 2.	The user proceed to the login page via a link or button.
@@ -20,9 +21,29 @@ Register Use Case
 
 3 Metrics and Measurements:
 
+Metrics: Performance attribute (Example: Speed)
+Measurement: Measures attribute (Example KM/H)
+Goal: Target value for that metric (Example: “We need to reach 20 KM/H or greater….”)
+Goals are target values for Iteration 01.
+
+Web Pages implemented 
+
+ * Measured in accessible pages that have some interactivity
+ * Goal is 4
+ * Currently have 	4
+
+Database Objects Implemented
+* Measured in the amount of data objects connected to web
+* Goal is >4
+* Currently have 2*
+
+Web Service Response time
+
+* Measured in milliseconds
+* Goal is <100 ms
+* Currently have ?
+
 Component Diagram:
 
 Issues and Bugs:
 * Server can't read files except by hard path.
-
-Documentation:

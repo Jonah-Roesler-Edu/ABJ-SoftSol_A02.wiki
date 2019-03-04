@@ -1,0 +1,33 @@
+This is the page which describes what we did for Iteration 02.
+
+2 Use Cases (Login and Register):
+
+2 CRC Cards (Login and Register:
+
+Look in iteration 02 branch word docx
+
+3 Metrics and Measurements:
+
+Metrics: Performance attribute (Example: Speed) Measurement: Measures attribute (Example KM/H) Goal: Target value for that metric (Example: “We need to reach 20 KM/H or greater….”) Goals are target values for Iteration 01.
+
+Web Pages implemented
+
+* Measured in accessible pages that have some interactivity
+* Goal is 
+* Currently have 
+
+Database Objects Implemented
+* Measured in the amount of data objects connected to web
+* Goal is 
+* Currently have 
+
+Web Service Response time
+* Measured in milliseconds
+* Goal is <100 ms
+* Currently have ?
+
+Component Diagram:
+
+Look in iteration 02 branch word docx
+
+Issues and Bugs:

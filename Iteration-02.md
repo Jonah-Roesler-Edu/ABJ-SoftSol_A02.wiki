@@ -1,5 +1,8 @@
 This is the page which describes what we did for Iteration 02.
 
+Project Initiation Doc
+https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
+
 2 Use Cases (Login and Register):
 
 2 CRC Cards (Login and Register:

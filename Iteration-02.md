@@ -3,9 +3,10 @@ This is the page which describes what we did for Iteration 02.
 Project Initiation Doc
 https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
 
-2 Use Cases (Login and Register):
+2 Use Cases (Profile and tasks):
 
-2 CRC Cards (Login and Register:
+CRC Cards (Profile and tasks:
+https://docs.google.com/document/d/1FhIPjuxzLeBZUprJ5IP2VxkiFnJBJMamTLvs4UnmN1k/edit?usp=sharing
 
 Look in iteration 02 branch word docx
 

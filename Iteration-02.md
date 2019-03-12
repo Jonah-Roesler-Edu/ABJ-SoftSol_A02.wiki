@@ -19,13 +19,13 @@ Metrics: Performance attribute (Example: Speed) Measurement: Measures attribute 
 Web Pages implemented
 
 * Measured in accessible pages that have some interactivity
-* Goal is 
-* Currently have 
+* Goal is 2
+* Currently have 1
 
 Database Objects Implemented
 * Measured in the amount of data objects connected to web
-* Goal is 
-* Currently have 
+* Goal is 2
+* Currently have 1
 
 Web Service Response time
 * Measured in milliseconds

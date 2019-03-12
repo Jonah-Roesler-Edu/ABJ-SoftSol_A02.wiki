@@ -1,18 +1,20 @@
 This is the page which describes what we did for Iteration 02.
 
 Project Initiation Doc
+
 https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
 
 2 Use Cases (Profile and tasks):
 
 CRC Cards (Profile and tasks:
+
 https://docs.google.com/document/d/1FhIPjuxzLeBZUprJ5IP2VxkiFnJBJMamTLvs4UnmN1k/edit?usp=sharing
 
 Look in iteration 02 branch word docx
 
 3 Metrics and Measurements:
 
-Metrics: Performance attribute (Example: Speed) Measurement: Measures attribute (Example KM/H) Goal: Target value for that metric (Example: “We need to reach 20 KM/H or greater….”) Goals are target values for Iteration 01.
+Metrics: Performance attribute (Example: Speed) Measurement: Measures attribute (Example KM/H) Goal: Target value for that metric (Example: “We need to reach 20 KM/H or greater….”) Goals are target values for Iteration 02.
 
 Web Pages implemented
 

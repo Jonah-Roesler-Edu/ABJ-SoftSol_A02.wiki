@@ -40,8 +40,8 @@ Web Service Response time
 * Currently have ?
 
 Component Diagram:
-
-Look in iteration 02 branch word docx
+Also viewable in the google doc
+![Iteration02 System](https://i.pinimg.com/originals/18/df/49/18df492b532c0e1451881f6ef1693ed2.png)
 
 https://drive.google.com/file/d/1XQ4t3O7W_DJMNVtJQA-vIMj1QmPiiDyw/view?usp=sharing
 

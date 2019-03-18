@@ -1,10 +1,10 @@
 This is the page which describes what we did for Iteration 02.
 
-Project Initiation Doc
+# Project Initiation Doc
 
 https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
 
-2 Use Cases:
+# 2 Use Cases:
 1. Check Profile, login/logout
 
 https://docs.google.com/drawings/d/1nXLSqYLGwUydQTHJX8Fu-347sebl6epndO0zOTP6ZoA/edit?usp=sharing
@@ -44,6 +44,8 @@ Also viewable in the google doc
 ![Iteration02 System](https://i.pinimg.com/originals/18/df/49/18df492b532c0e1451881f6ef1693ed2.png)
 
 States Machine Diagrams:
+Task State Diagram
+
 
 
 Issues and Bugs:

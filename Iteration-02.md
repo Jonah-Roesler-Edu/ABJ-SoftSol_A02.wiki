@@ -6,7 +6,12 @@ https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/
 
 2 Use Cases:
 1. Check Profile, login/logout
+
+https://docs.google.com/drawings/d/1nXLSqYLGwUydQTHJX8Fu-347sebl6epndO0zOTP6ZoA/edit?usp=sharing
+
 2. Check Tasks/Create task
+
+https://docs.google.com/drawings/d/14lHFEz7zYCTe_TDjdbpvtUvSGL6929HlxeBk7vOTiZ4/edit?usp=sharing
 
 CRC Cards (Profile and tasks:
 
@@ -37,5 +42,9 @@ Web Service Response time
 Component Diagram:
 
 Look in iteration 02 branch word docx
+
+https://docs.google.com/drawings/d/1PEjtqKALMaWGIWK_ieuB47NWqPHZ6NjjWOYHkZ72zvo/edit?usp=sharing
+
+States Machine Diagram:
 
 Issues and Bugs:

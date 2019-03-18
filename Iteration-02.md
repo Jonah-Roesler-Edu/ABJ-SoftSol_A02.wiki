@@ -23,7 +23,7 @@ Web Pages implemented
 
 * Measured in accessible pages that have some interactivity
 * Goal is 2
-* Currently have 1
+* Currently have 2
 
 Database Objects Implemented
 * Measured in the amount of data objects connected to web

@@ -35,10 +35,10 @@ Web Service Response time
 * Goal is <100 ms
 * Currently have ?
 
-Component Diagram:
+## Component Diagram:
 ![Iteration02 System](https://i.pinimg.com/originals/9b/84/22/9b8422d08f5a18d9cb26ac6cbf927eee.png)
 
-States Machine Diagrams:
+## States Machine Diagrams:
 
 Task State Diagram
 ![Task State Diagram](https://i.pinimg.com/originals/2f/23/57/2f2357cd52397b1527b18cf0e7c8d46c.png)
@@ -46,5 +46,5 @@ Task State Diagram
 Session State Diagram
 ![Session State Diagram](https://i.pinimg.com/originals/12/56/07/1256073930d3392bd996afa4f1f9a134.png)
 
-Issues and Bugs:
+## Issues and Bugs:
 Not deleting or editing entries in tables or employees yet.

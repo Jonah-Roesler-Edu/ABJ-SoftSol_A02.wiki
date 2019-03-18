@@ -47,6 +47,6 @@ Session State Diagram
 ![Session State Diagram](https://i.pinimg.com/originals/12/56/07/1256073930d3392bd996afa4f1f9a134.png)
 
 Message State Diagram
-![Message State Diagram](https://pin.it/gz7b5esc6fiyxu)
+![Message State Diagram](https://i.pinimg.com/originals/a8/ac/32/a8ac3293a34391646325e0e9aed6ab26.jpg)
 ## Issues and Bugs:
 Not deleting or editing entries in tables or employees yet.

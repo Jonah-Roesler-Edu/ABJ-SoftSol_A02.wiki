@@ -5,7 +5,7 @@ Project Initiation Doc
 https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
 
 2 Use Cases:
-1. Check Profile
+1. Check Profile, login/logout
 2. Check Tasks/Create task
 
 CRC Cards (Profile and tasks:

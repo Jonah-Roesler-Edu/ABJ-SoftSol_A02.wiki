@@ -43,7 +43,7 @@ Component Diagram:
 
 Look in iteration 02 branch word docx
 
-https://docs.google.com/drawings/d/1PEjtqKALMaWGIWK_ieuB47NWqPHZ6NjjWOYHkZ72zvo/edit?usp=sharing
+https://drive.google.com/file/d/1XQ4t3O7W_DJMNVtJQA-vIMj1QmPiiDyw/view?usp=sharing
 
 States Machine Diagram:
 

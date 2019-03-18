@@ -43,8 +43,7 @@ Component Diagram:
 Also viewable in the google doc
 ![Iteration02 System](https://i.pinimg.com/originals/18/df/49/18df492b532c0e1451881f6ef1693ed2.png)
 
-https://drive.google.com/file/d/1XQ4t3O7W_DJMNVtJQA-vIMj1QmPiiDyw/view?usp=sharing
+States Machine Diagrams:
 
-States Machine Diagram:
 
 Issues and Bugs:

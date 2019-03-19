@@ -44,7 +44,7 @@ Task State Diagram
 ![Task State Diagram](https://i.pinimg.com/originals/2f/23/57/2f2357cd52397b1527b18cf0e7c8d46c.png)
 
 Session State Diagram
-![Session State Diagram](https://i.pinimg.com/originals/12/56/07/1256073930d3392bd996afa4f1f9a134.png)
+![Session State Diagram](https://i.pinimg.com/originals/b7/75/16/b77516af184416e6558a41f38ac7ad70.png)
 
 Message State Diagram
 ![Message State Diagram](https://i.pinimg.com/originals/a8/ac/32/a8ac3293a34391646325e0e9aed6ab26.jpg)

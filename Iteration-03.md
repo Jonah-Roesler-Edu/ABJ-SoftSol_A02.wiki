@@ -6,6 +6,7 @@ Jonah
 Team Lead: Jonah
 
 ## Project Initiation Document:
+https://docs.google.com/document/d/1RMGJ2fMsNFrztCJJLdfXx-Ep5BaqLLr5Fk6ETmDwfpU/edit?usp=sharing
 
 ## Use cases
 1. Update/Delete Profile

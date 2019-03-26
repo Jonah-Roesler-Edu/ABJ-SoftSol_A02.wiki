@@ -1,6 +1,8 @@
 # ABJ Softsol: Synergism Iteration03
 Alyssa
+
 Bogdan
+
 Jonah
 
 Team Lead: Jonah
